@@ -1,0 +1,1 @@
+{"description":"The Dorm-Raid Savoury Oat Bowl — a 10-minute, high-protein student breakfast from a basic fridge","license":"MIT","main":"main.ts","name":"fridge-raid-breakfast","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
