@@ -21,4 +21,7 @@ Protein: ~28g per serving (eggs 12g, yogurt 10g, oats 5g, spinach 1g). One pan, 
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
+if (recipe.length < 1 || recipe.length > 1000 || recipe.trim().length === 0) {
+  throw new Error(`entry gate: recipe must be 1-1000 non-blank characters, got ${recipe.length}`);
+}
 writeFileSync(join(outDir, "entry.txt"), recipe, "utf8");
